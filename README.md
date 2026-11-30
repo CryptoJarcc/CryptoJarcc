@@ -3,6 +3,7 @@
 </p>
 
 <h3 align="center">The crypto wallet and tip bot that lives inside Discord</h3>
+<p align="center"><i>The first of the new generation of tip bots. Often copied, never matched. On Discord since September 8, 2025.</i></p>
 
 <p align="center">
   <a href="https://new.cryptojar.cc"><b>Website</b></a> ·
@@ -47,7 +48,7 @@ Every command is explained at **[new.cryptojar.cc/commands](https://new.cryptoja
 
 ## For projects
 
-Want your token on CryptoJar? See **[listing and pricing](https://new.cryptojar.cc/listing)**: one-time fee, no subscription.
+Want your token on CryptoJar? List a token for **$99.99** or a coin for **$149.99**, one-time, no subscription. See **[listing and pricing](https://new.cryptojar.cc/listing)**.
 
 ## Links
 
