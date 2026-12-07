@@ -10,7 +10,8 @@
   <a href="https://discord.com/oauth2/authorize?client_id=1414376186024296638"><b>Add the bot</b></a> ·
   <a href="https://discord.gg/cjar"><b>Discord</b></a> ·
   <a href="https://new.cryptojar.cc/docs"><b>Docs</b></a> ·
-  <a href="https://new.cryptojar.cc/commands"><b>Commands</b></a>
+  <a href="https://new.cryptojar.cc/commands"><b>Commands</b></a> ·
+  <a href="https://create.cjar.cc"><b>Launchpad</b></a>
 </p>
 
 ---
@@ -38,6 +39,48 @@
 Supported networks include Solana, Ethereum, Base, Polygon, BNB Chain, Tron, WAX, Cronos and many custom chains.
 See them all, with live prices, at **[new.cryptojar.cc/assets](https://new.cryptojar.cc/assets)**.
 
+## Our sites
+
+| Site | What it is |
+|---|---|
+| 🫙 **[new.cryptojar.cc](https://new.cryptojar.cc)** | The main website: features, every command, docs, supported coins with live prices, and listing info. |
+| 🚀 **[create.cjar.cc](https://create.cjar.cc)** | **Create.CJar.cc**, our multi-chain fair launchpad. Launch a coin on BNB Chain, Base, Polygon, Cronos or WAX. |
+| 🏠 **[cjar.cc](https://cjar.cc/login?ref=CRYPTOJAR)** | **CryptoJar Community**, the hub on the web: chat, tip, play mini games, grab drops and colour the pixel wall. |
+| 🔁 **[Swap.cc](https://swap.drsilver.cc/)** | Swap every coin and token you hold on CryptoJar, trade and make P2P deals. |
+| 📺 **[twitch.tv/cryptojarcc](https://www.twitch.tv/cryptojarcc)** | Our 24/7 live stream: the Discord tips chat live on screen, live coin prices and Jar Points. |
+| 🧩 **[swagger.cryptojar.cc](https://swagger.cryptojar.cc/api-docs/)** | API reference: try every endpoint of the CryptoJar API in your browser. |
+
+## Create.CJar.cc: the multi-chain launchpad
+
+<p><a href="https://create.cjar.cc"><b>create.cjar.cc</b></a> brings the bonding-curve launchpad model to <b>BNB Chain, Base, Polygon, Cronos and WAX</b>, all from one page.</p>
+
+- **Launch in one transaction:** about **$1** in the chain's own token, plus gas. Add a name, ticker and image, and your coin trades from its first second.
+- **Fair launch:** 100% of the supply is minted into the coin's own pool contract. No presale, no team or creator allocation.
+- **Bonding curve:** every coin opens at roughly a $3,000 market cap; 72.27% of the supply is sold on the curve and 27.73% is held back for the DEX pool.
+- **Automatic graduation:** when the curve sells out, the coin lists itself on its chain's DEX in the same transaction as the last buy.
+
+  | Chain | DEX |
+  |---|---|
+  | BNB Chain | PancakeSwap V3 |
+  | Base | Uniswap V3 |
+  | Polygon | Uniswap V3 |
+  | Cronos | VVS Finance V3 |
+  | WAX | Alcor |
+
+- **Liquidity locked forever:** the DEX liquidity position goes to a lock contract with **no withdrawal function**. Nobody can remove it, not the creator and not the platform.
+- **Creator earnings:** 0.2% of every curve trade plus 2.5% of the raise at graduation, claimable from the coin page.
+- **Fees, all of them:** 1% per curve trade (0.5% platform, 0.2% creator, 0.3% stays in the pool) and 10% of the raise at graduation (7.5% platform, 2.5% creator).
+- **Non-custodial:** every trade is signed in your own wallet (MetaMask or any EVM wallet; Anchor, Wombat or Cloud Wallet on WAX).
+- **Live charts:** candlesticks from 1 minute to all-time, a live trades feed, holders and pool data on every coin page.
+- **Straight to Discord:** launchpad coins get a discounted CryptoJar listing, free once they graduate.
+
+<sub>Coins on Create.CJar.cc are created by users and are high risk. Only spend what you can afford to lose. Not financial advice.</sub>
+
+## For developers
+
+The **CryptoJar API** lets approved bots send tips, read balances, track deposits and withdrawals, and receive signed webhooks.
+API access is private: request it in our [Discord](https://discord.gg/cjar). Read the [API docs](https://new.cryptojar.cc/docs) or try the endpoints in [Swagger](https://swagger.cryptojar.cc/api-docs/).
+
 ## Get started
 
 1. [Add CryptoJar to your Discord server](https://discord.com/oauth2/authorize?client_id=1414376186024296638), or join a server that already uses it.
@@ -52,13 +95,27 @@ Want your token on CryptoJar? List a token for **$99.99** or a coin for **$149.9
 
 ## Links
 
-- 🌐 Website: [new.cryptojar.cc](https://new.cryptojar.cc)
-- 💬 Discord: [discord.gg/cjar](https://discord.gg/cjar)
+**Community**
+- 💬 Discord: [discord.gg/cjar](https://discord.gg/cjar) · [Discord server directory](https://discord.com/servers/cryptojar-cc-1413957133346799658)
 - 𝕏 X: [@CryptoJarcc](https://x.com/CryptoJarcc)
 - ✈️ Telegram: [t.me/cryptojarcc](https://t.me/cryptojarcc)
 - 👽 Reddit: [r/CryptoJarcc](https://www.reddit.com/r/CryptoJarcc)
 - ▶️ YouTube: [@CryptoJarcc](https://www.youtube.com/@CryptoJarcc)
-- ⭐ Reviews: [Top.gg](https://top.gg/bot/1414376186024296638) · [Blockmap](https://blockmap.one/c/cryptojar/)
-- ✉️ Support: support@cryptojar.cc
+- 📺 Twitch: [twitch.tv/cryptojarcc](https://www.twitch.tv/cryptojarcc)
+- 📝 Medium: [@CryptoJar.cc](https://medium.com/@CryptoJar.cc)
+- 💼 LinkedIn: [cryptojarcc](https://www.linkedin.com/in/cryptojarcc/)
+
+**Products**
+- 🫙 Website: [new.cryptojar.cc](https://new.cryptojar.cc) · [Add the bot](https://discord.com/oauth2/authorize?client_id=1414376186024296638)
+- 🚀 Launchpad: [create.cjar.cc](https://create.cjar.cc)
+- 🏠 Community hub: [cjar.cc](https://cjar.cc/login?ref=CRYPTOJAR)
+- 🔁 Swap.cc: [swap.drsilver.cc](https://swap.drsilver.cc/)
+- 🧩 API: [docs](https://new.cryptojar.cc/docs) · [Swagger](https://swagger.cryptojar.cc/api-docs/)
+
+**Reviews**
+- ⭐ [Top.gg](https://top.gg/bot/1414376186024296638) · [Blockmap](https://blockmap.one/c/cryptojar/) · [AlternativeTo](https://alternativeto.net/software/cryptojar-cc/about/) · [Product Hunt](https://www.producthunt.com/products/cryptojar-cc) · [Trustpilot](https://www.trustpilot.com/review/cryptojar.cc)
+
+**Contact**
+- ✉️ support@cryptojar.cc (listings, payments, partnerships; a real person replies)
 
 <sub>CryptoJar is a utility tool, not a financial service. The CryptoJar name and logos belong to CryptoJar.cc, see the <a href="https://new.cryptojar.cc/docs#/brand/brand-trademark">brand guidelines</a>.</sub>
