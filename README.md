@@ -118,4 +118,4 @@ Want your token on CryptoJar? List a token for **$99.99** or a coin for **$149.9
 **Contact**
 - ✉️ support@cryptojar.cc (listings, payments, partnerships; a real person replies)
 
-<sub>CryptoJar is a utility tool, not a financial service. The CryptoJar name and logos belong to CryptoJar.cc, see the <a href="https://new.cryptojar.cc/docs#/brand/brand-trademark">brand guidelines</a>.</sub>
+<sub>CryptoJar is a utility tool, not a financial service. CryptoJar™, CryptoJar.cc™, CJar™ and the jar logo are trademarks of CryptoJar.cc (in use since September 2025). © 2025–2026 CryptoJar.cc, all rights reserved. See the <a href="https://new.cryptojar.cc/docs#/brand/brand-trademark">brand guidelines</a>.</sub>
