@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | **143,000+** | users |
-| **410+** | Discord servers |
+| **420+** | Discord servers |
 | **60+** | coins and tokens |
 | **32** | blockchain networks |
 | **0%** | fees on tips and drops |
