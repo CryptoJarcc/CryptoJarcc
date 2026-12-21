@@ -1,16 +1,16 @@
 <p align="center">
-  <a href="https://new.cryptojar.cc"><img src="cryptojar-logo.png" alt="CryptoJar.cc" width="440"></a>
+  <a href="https://cryptojar.cc"><img src="cryptojar-logo.png" alt="CryptoJar.cc" width="440"></a>
 </p>
 
 <h3 align="center">The crypto wallet and tip bot that lives inside Discord</h3>
 <p align="center"><i>The first of the new generation of tip bots. Often copied, never matched. On Discord since September 8, 2025.</i></p>
 
 <p align="center">
-  <a href="https://new.cryptojar.cc"><b>Website</b></a> ·
+  <a href="https://cryptojar.cc"><b>Website</b></a> ·
   <a href="https://discord.com/oauth2/authorize?client_id=1414376186024296638"><b>Add the bot</b></a> ·
   <a href="https://discord.gg/cjar"><b>Discord</b></a> ·
-  <a href="https://new.cryptojar.cc/docs"><b>Docs</b></a> ·
-  <a href="https://new.cryptojar.cc/commands"><b>Commands</b></a> ·
+  <a href="https://cryptojar.cc/docs"><b>Docs</b></a> ·
+  <a href="https://cryptojar.cc/commands"><b>Commands</b></a> ·
   <a href="https://create.cjar.cc"><b>Launchpad</b></a>
 </p>
 
@@ -37,13 +37,13 @@
 - **For projects:** list your token and put it in front of every CryptoJar user.
 
 Supported networks include Solana, Ethereum, Base, Polygon, BNB Chain, Tron, WAX, Cronos and many custom chains.
-See them all, with live prices, at **[new.cryptojar.cc/assets](https://new.cryptojar.cc/assets)**.
+See them all, with live prices, at **[cryptojar.cc/assets](https://cryptojar.cc/assets)**.
 
 ## Our sites
 
 | Site | What it is |
 |---|---|
-| 🫙 **[new.cryptojar.cc](https://new.cryptojar.cc)** | The main website: features, every command, docs, supported coins with live prices, and listing info. |
+| 🫙 **[cryptojar.cc](https://cryptojar.cc)** | The main website: features, every command, docs, supported coins with live prices, and listing info. |
 | 🚀 **[create.cjar.cc](https://create.cjar.cc)** | **Create.CJar.cc**, our multi-chain fair launchpad. Launch a coin on BNB Chain, Base, Polygon, Cronos or WAX. |
 | 🏠 **[cjar.cc](https://cjar.cc/login?ref=CRYPTOJAR)** | **CryptoJar Community**, the hub on the web: chat, tip, play mini games, grab drops and colour the pixel wall. |
 | 🔁 **[Swap.cc](https://swap.drsilver.cc/)** | Swap every coin and token you hold on CryptoJar, trade and make P2P deals. |
@@ -79,7 +79,7 @@ See them all, with live prices, at **[new.cryptojar.cc/assets](https://new.crypt
 ## For developers
 
 The **CryptoJar API** lets approved bots send tips, read balances, track deposits and withdrawals, and receive signed webhooks.
-API access is private: request it in our [Discord](https://discord.gg/cjar). Read the [API docs](https://new.cryptojar.cc/docs) or try the endpoints in [Swagger](https://swagger.cryptojar.cc/api-docs/).
+API access is private: request it in our [Discord](https://discord.gg/cjar). Read the [API docs](https://cryptojar.cc/docs) or try the endpoints in [Swagger](https://swagger.cryptojar.cc/api-docs/).
 
 ## Get started
 
@@ -87,11 +87,11 @@ API access is private: request it in our [Discord](https://discord.gg/cjar). Rea
 2. Deposit in a DM with the bot: `jdeposit sol`
 3. Tip and drop: `jtip @friend $1 sol`, `jairdrop $5 sol 10m`
 
-Every command is explained at **[new.cryptojar.cc/commands](https://new.cryptojar.cc/commands)**.
+Every command is explained at **[cryptojar.cc/commands](https://cryptojar.cc/commands)**.
 
 ## For projects
 
-Want your token on CryptoJar? List a token for **$99.99** or a coin for **$149.99**, one-time, no subscription. See **[listing and pricing](https://new.cryptojar.cc/listing)**.
+Want your token on CryptoJar? List a token for **$99.99** or a coin for **$149.99**, one-time, no subscription. See **[listing and pricing](https://cryptojar.cc/listing)**.
 
 ## Links
 
@@ -106,11 +106,11 @@ Want your token on CryptoJar? List a token for **$99.99** or a coin for **$149.9
 - 💼 LinkedIn: [cryptojarcc](https://www.linkedin.com/in/cryptojarcc/)
 
 **Products**
-- 🫙 Website: [new.cryptojar.cc](https://new.cryptojar.cc) · [Add the bot](https://discord.com/oauth2/authorize?client_id=1414376186024296638)
+- 🫙 Website: [cryptojar.cc](https://cryptojar.cc) · [Add the bot](https://discord.com/oauth2/authorize?client_id=1414376186024296638)
 - 🚀 Launchpad: [create.cjar.cc](https://create.cjar.cc)
 - 🏠 Community hub: [cjar.cc](https://cjar.cc/login?ref=CRYPTOJAR)
 - 🔁 Swap.cc: [swap.drsilver.cc](https://swap.drsilver.cc/)
-- 🧩 API: [docs](https://new.cryptojar.cc/docs) · [Swagger](https://swagger.cryptojar.cc/api-docs/)
+- 🧩 API: [docs](https://cryptojar.cc/docs) · [Swagger](https://swagger.cryptojar.cc/api-docs/)
 
 **Reviews**
 - ⭐ [Top.gg](https://top.gg/bot/1414376186024296638) · [Blockmap](https://blockmap.one/c/cryptojar/) · [AlternativeTo](https://alternativeto.net/software/cryptojar-cc/about/) · [Product Hunt](https://www.producthunt.com/products/cryptojar-cc) · [Trustpilot](https://www.trustpilot.com/review/cryptojar.cc)
@@ -118,4 +118,4 @@ Want your token on CryptoJar? List a token for **$99.99** or a coin for **$149.9
 **Contact**
 - ✉️ support@cryptojar.cc (listings, payments, partnerships; a real person replies)
 
-<sub>CryptoJar is a utility tool, not a financial service. CryptoJar™, CryptoJar.cc™, CJar™ and the jar logo are trademarks of CryptoJar.cc (in use since September 2025). © 2025–2026 CryptoJar.cc, all rights reserved. See the <a href="https://new.cryptojar.cc/docs#/brand/brand-trademark">brand guidelines</a>.</sub>
+<sub>CryptoJar is a utility tool, not a financial service. CryptoJar™, CryptoJar.cc™, CJar™ and the jar logo are trademarks of CryptoJar.cc (in use since September 2025). © 2025–2026 CryptoJar.cc, all rights reserved. See the <a href="https://cryptojar.cc/docs#/brand/brand-trademark">brand guidelines</a>.</sub>
