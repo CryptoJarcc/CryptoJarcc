@@ -21,9 +21,10 @@
 | | |
 |---|---|
 | **143,000+** | users |
-| **420+** | Discord servers |
+| **430+** | Discord servers |
 | **70+** | coins and tokens |
-| **32** | blockchain networks |
+| **21** | xStocks (tokenized stocks), such as NVIDIA and Apple |
+| **33** | blockchain networks |
 | **0%** | fees on tips and drops |
 | **24/7** | human support |
 
@@ -43,7 +44,7 @@ See them all, with live prices, at **[cryptojar.cc/assets](https://cryptojar.cc/
 
 | Site | What it is |
 |---|---|
-| 🫙 **[cryptojar.cc](https://cryptojar.cc)** | The main website: features, every command, docs, supported coins with live prices, and listing info. |
+| 🫙 **[cryptojar.cc](https://cryptojar.cc)** | The main website: features, every command, docs, supported coins and [21 stocks](https://cryptojar.cc/assets/xstocks) with live prices, and listing info. |
 | 🚀 **[create.cjar.cc](https://create.cjar.cc)** | **Create.CJar.cc**, our multi-chain fair launchpad. Launch a coin on BNB Chain, Base, Polygon, Cronos or WAX. |
 | 🏠 **[cjar.cc](https://cjar.cc/login?ref=CRYPTOJAR)** | **CryptoJar Community**, the hub on the web: chat, tip, play mini games, grab drops and colour the pixel wall. |
 | 🔁 **[Swap.cc](https://swap.drsilver.cc/)** | Swap every coin and token you hold on CryptoJar, trade and make P2P deals. |
