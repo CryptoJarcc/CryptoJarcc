@@ -56,7 +56,7 @@ xStocks are tokens on Solana that track the price of real stocks and funds. They
 
 Live prices, commands and answers: **[cryptojar.cc/assets/xstocks](https://cryptojar.cc/assets/xstocks)**.
 
-<sub>xStocks are issued by Backed, not by CryptoJar.cc. They give no shareholder rights and are not available in the United States; other countries can have limits too. Not financial advice.</sub>
+<sub>xStocks are issued by Backed, not by CryptoJar.cc. They give no shareholder rights. Country rules can apply. Not financial advice.</sub>
 
 ## Our sites
 
