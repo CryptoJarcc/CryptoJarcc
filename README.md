@@ -34,7 +34,7 @@
 - **Tipping:** tip one member, a role or a whole channel, in coins or in dollars (`jtip @friend $1 sol`).
 - **Stocks:** tip, airdrop and drop [21 xStocks](https://cryptojar.cc/assets/xstocks) the same way (`jtip @friend $1 nvdax`).
 - **Drops & games:** airdrops, redpackets, phrase drops, trivia and math drops with crypto prizes.
-- **Personal wallet:** deposit and withdraw privately in DMs with the bot. Only the network fee applies to withdrawals.
+- **Personal wallet:** deposit and withdraw privately in DMs with the bot. A small fee covers the network costs of a withdrawal.
 - **Server tools:** server stats and leaderboards, XP rank roles and automod. Verified by Discord with all privileged intents.
 - **Server store:** sell and buy Discord roles for crypto.
 - **For projects:** list your token and put it in front of every CryptoJar user.
